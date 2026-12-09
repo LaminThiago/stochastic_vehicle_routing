@@ -1,9 +1,4 @@
 # VRPSD — Branch-Price-and-Cut em Python
-
-![Python](https://img.shields.io/badge/Python-3.9%2B-blue)
-![Gurobi](https://img.shields.io/badge/Solver-Gurobi-red)
-![Numba](https://img.shields.io/badge/JIT-Numba-green)
-
 Reimplementação em Python dos algoritmos exato (`BP&C`) e heurístico (`h-BP&C`) de **Florio, Hartl e Minner (2020)** para o Problema de Roteamento de Veículos com Demandas Estocásticas (*VRPSD*) sob política de reabastecimento ótimo. 
 - Não funciona sem uma licença do gurobi WLS
 
